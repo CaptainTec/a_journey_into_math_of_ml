@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+plotly
+tqdm
+torch
+jupyter
+notebook
+nbconvert
+ipython
